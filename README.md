@@ -4,7 +4,9 @@ An independent, original card game inspired by Skyjo, made for the [Kata Arcade]
 
 ## Play
 
-Run `npm start` and visit http://127.0.0.1:8000. Run rules tests with `npm test`. The game uses static HTML, CSS, and JavaScript; a 3D library was unnecessary for this tabletop interface.
+Run `npm start` and visit http://127.0.0.1:8000. The static site uses the checked-in JavaScript output from `app.ts` and `game.ts`; no build is required to play.
+
+To work on the source, run `npm ci`, `npm run typecheck`, `npm run build`, and `npm test`. Commit updated `app.js` and `game.js` with changes to their TypeScript sources.
 
 ## Rules
 
