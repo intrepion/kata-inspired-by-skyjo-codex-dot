@@ -21,3 +21,12 @@ jobs:
       - run: npm run build
       - run: git diff --exit-code -- app.js game.js
       - run: npm test
+
+      - name: Install locked coverage tools
+        if: github.event_name == 'pull_request'
+        run: npm ci --prefix coverage-tools --ignore-scripts
+      - name: Report authored coverage
+        if: github.event_name == 'pull_request'
+        run: |
+          npm --prefix coverage-tools run report
+          cat coverage-tools/coverage-report.json
