@@ -3,8 +3,8 @@
 From the repository root with Node.js 24:
 
 ```sh
-npm ci --prefix coverage-tools --ignore-scripts
-npm run --prefix coverage-tools report
+npm ci --prefix .github/coverage-tools --ignore-scripts
+npm run --prefix .github/coverage-tools report
 ```
 
 Measures authored rules and UI in game.ts and app.ts. Excludes generated JavaScript, test fixtures, and tooling. No coverage threshold is enforced.

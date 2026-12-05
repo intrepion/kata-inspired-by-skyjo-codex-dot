@@ -1,6 +1,6 @@
 const fs=require('node:fs'),p=require('node:path'),cp=require('node:child_process'),a=require('node:assert/strict'),ts=require('typescript'),{createInstrumenter}=require('istanbul-lib-instrument'),{createCoverageMap}=require('istanbul-lib-coverage');
 const names=['app.ts','game.ts'],all=createCoverageMap({}),maps={};
-const root=p.join(__dirname,'..'),read=n=>fs.readFileSync(p.join(root,n));
+const root=p.join(__dirname,'..','..'),read=n=>fs.readFileSync(p.join(root,n));
 const parent=fs.realpathSync(require('node:os').tmpdir());
 const stage=fs.mkdtempSync(p.join(parent,'low-tide-coverage-'));
 try {
